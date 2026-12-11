@@ -4,7 +4,7 @@ public class ZeroMatrix
 {
     public static void setZeros(int[][] matrix)
     {
-        if(matrix == null) || matrix.length == 0 || matrix[0].length == 0)
+        if(matrix == null || matrix.length == 0 || matrix[0].length == 0)
         {
             return;
         }
@@ -106,7 +106,7 @@ public class ZeroMatrix
             {9, 10, 11, 12}
         };
         System.out.println("Test 1 (Single zero in middle):");
-        setZeroes(test1);
+        setZeros(test1);
         printMatrix(test1);
 
         // Test 2: Zero in the first row/column (edge case for marker storage)
@@ -116,7 +116,7 @@ public class ZeroMatrix
             {7, 8, 9}
         };
         System.out.println("Test 2 (Zero at [0][0]):");
-        setZeroes(test2);
+        setZeros(test2);
         printMatrix(test2);
 
         // Test 3: Matrix with no zeros
@@ -125,7 +125,7 @@ public class ZeroMatrix
             {3, 4}
         };
         System.out.println("Test 3 (No zeros):");
-        setZeroes(test3);
+        setZeros(test3);
         printMatrix(test3);
     }
 }
